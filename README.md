@@ -69,4 +69,5 @@ Os documentos apresentados abordam o funcionamento e a aplicação da **linguage
 4. **Why were old games programmed in assembly when higher level languages existed? - Stack Overflow** — Discussão sobre limitações de hardware e necessidade de controle direto.
 
 
+[Link do notebook compartilhado](https://notebook.google.com/notebook/8bb5584d-e9ee-4308-8049-ae1e6bd6e6c2)
 
