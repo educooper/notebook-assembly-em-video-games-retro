@@ -26,6 +26,8 @@ Apesar das diferenças de geração e barramento (8 bits vs. 16 bits), os consol
 
 ## Fontes
 
+Os documentos apresentados abordam o funcionamento e a aplicação da **linguagem de montagem**, amplamente conhecida como **Assembly**, na programação de sistemas de computação e consoles de jogos clássicos como o **NES** e o **SNES**. O material explica que cada arquitetura de hardware exige códigos específicos que são convertidos em instruções de máquina por meio de um **montador**, destacando a importância de gerenciar **registradores** e blocos de memória. Além disso, os textos mostram como essa linguagem de baixo nível permitia aos desenvolvedores obter um controle preciso sobre o hardware para criar gráficos, gerenciar telas e otimizar o desempenho de títulos lendários. Por fim, são fornecidos exemplos práticos de códigos, manuais técnicos de hardware e estruturas curriculares voltadas para o ensino do desenvolvimento de jogos retrô utilizando a linguagem.
+
 Arcade Games: Source Code Collection - Michael R. Cook
 Assembly – Wikipédia, a enciclopédia livre
 Fazendo um Algoritmo em Assembly de SNES e MEGA DRIVE. Coisa Simples. - YouTube
@@ -41,12 +43,6 @@ Programming a 40KB NES Game (in Assembly) - YouTube
 Retro Game Programming Languages - Assembly, C, Shaders and BASIC - Retro Reversing (Reverse Engineering)  - YouTube
 [Why were old games programmed in assembly when higher level languages existed? - Stack Overflow](https://stackoverflow.com/questions/4904707/why-were-old-games-programmed-in-assembly-when-higher-level-languages-existed)
 
-
-##  Notebook Assembly e Video games Antigos 
-
- 11 fontes·25 de nov. de 2026
-
-Os documentos apresentados abordam o funcionamento e a aplicação da **linguagem de montagem**, amplamente conhecida como **Assembly**, na programação de sistemas de computação e consoles de jogos clássicos como o **NES** e o **SNES**. O material explica que cada arquitetura de hardware exige códigos específicos que são convertidos em instruções de máquina por meio de um **montador**, destacando a importância de gerenciar **registradores** e blocos de memória. Além disso, os textos mostram como essa linguagem de baixo nível permitia aos desenvolvedores obter um controle preciso sobre o hardware para criar gráficos, gerenciar telas e otimizar o desempenho de títulos lendários. Por fim, são fornecidos exemplos práticos de códigos, manuais técnicos de hardware e estruturas curriculares voltadas para o ensino do desenvolvimento de jogos retrô utilizando a linguagem.
 
 ### **Manuais Técnicos (PDF)**
 
